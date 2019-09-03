@@ -37,11 +37,13 @@
     followers: {
       1: {
         athlete_id: 1,
-        follower_id: 2    
+        follower_id: 2, 
+        personal_record: 8509,
       },
       2: {
         athlete_id: 2,
-        follower_id: 3    
+        follower_id: 3,
+        personal_record: 8509    
       },
     },
     stats: {
