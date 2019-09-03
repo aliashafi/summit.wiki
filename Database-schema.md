@@ -29,17 +29,6 @@
 * index on `[follower_id, athlete_id], unique: true`
 * both `follower_id` and `athlete_id` reference `athletes`
 
-**`stats`**
-
-| column name                  |data type| details               |
-|------------------------------|---------|-----------------------|
-| id                           | integer | not null, primary key |
-| athlete_id                   | integer | not null, foreign key |
-| biggest_ride_distance        | integer | not null, default: 0  |
-| biggest_climb_elevation_gain | integer | not null, default: 0  |
-
-* index on `[:athlete_id]`
-
 
 **`activities`**
 
