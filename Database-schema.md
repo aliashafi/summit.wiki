@@ -52,7 +52,6 @@
 | title           | string    | not null                         |
 | distance        | integer   | not null, default: 0             |
 | description     | string    |                                  |
-| moving_time     | integer   | not null, default: 0             |
 | elapsed_time    | integer   | not null, default: 0             |
 | elevation_gain  | integer   | not null, default: 0             |
 | start_date      | integer   | not null                         |
@@ -65,6 +64,8 @@
 * all stats default to 0
 * `description` does not need to be present
 * average_speed will be calculated in the model 
+* `elapsed_time` in seconds 
+
 
 **`segment_records`**
 
@@ -76,7 +77,8 @@
 | personal_record | integer   | not null                            |
 
 * `athlete_id` references `athlete` 
-* `segment_id` references `segment`  
+* `segment_id` references `segment`
+* `personal_record` in seconds to complete segment 
 
 **`segments`**
 
