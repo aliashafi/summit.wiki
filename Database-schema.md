@@ -107,4 +107,4 @@
 * `activity_id` references `activity` 
 
 #### Overview 
-An athlete will have a `profile` with listed `stats`, recent `activities` and `followers`. A user can post an `activity` of type "Run", "Swim" or "Bike". Any user can `comment` or give `kudos`. 
+An athlete will have a `profile` with listed `stats` calculated from all activities, recent `activities` and `followers`. A user can post an `activity` of type "Run", "Swim" or "Bike". Any user can `comment` or give `kudos`. 
