@@ -46,18 +46,6 @@
         personal_record: 8509    
       },
     },
-    stats: {
-      1: {
-        athlete_id: 1,
-        biggest_ride_distance: 100,
-        biggest_climb_elevation_gain: 3000 
-      },
-      2: {
-        athlete_id: 2,
-        biggest_ride_distance: 200,
-        biggest_climb_elevation_gain: 4000 
-      },
-    },
 
     activities: {
       1: {
