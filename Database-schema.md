@@ -57,16 +57,14 @@
 | elevation_gain  | integer   | not null, default: 0             |
 | start_date      | integer   | not null                         |
 | end_date        | integer   | not null                         |
-| timezone        | integer   | not null                         |
 | coordinates     | array     | not null                         |
-| average_speed   | integer   | not null                         |
-| max_speed       | integer   | not null                         |
 | personal_record | boolean   | includes: [true, false]          |
 
 * `athlete_id` references a given athlete
 * `coordinates` will be imported from gpx file to render map
 * all stats default to 0
 * `description` does not need to be present
+* average_speed will be calculated in the model 
 
 **`segment_records`**
 
