@@ -1,4 +1,3 @@
-### Database Schema
 
 **`athletes`**
 
@@ -66,6 +65,14 @@
 * average_speed will be calculated in the model 
 * `elapsed_time` in seconds 
 
+**`segments`**
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| coordinates | array     | not null              |
+| title       | string    | not null              |
+
 
 **`segment_records`**
 
@@ -80,13 +87,6 @@
 * `segment_id` references `segment`
 * `personal_record` in seconds to complete segment 
 
-**`segments`**
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| coordinates | array     | not null              |
-| title       | string    | not null              |
 
 **`kudos`**
 
