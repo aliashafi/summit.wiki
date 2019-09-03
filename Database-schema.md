@@ -12,7 +12,6 @@
 | state               | string   |                                |
 | country             | string   |                                |
 | sex                 | string   | not null, includes: ['M', 'F'] |
-| mutual_friend_count | integer  |                                |
 | session_token       | string   | not null, uniqueness: true     |
 | password_digest     | string   | not null                       |
 | created_at          | datetime | not null                       |
