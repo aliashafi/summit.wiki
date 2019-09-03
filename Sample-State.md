@@ -66,7 +66,6 @@
         title: "fastest run ever!",
         description: "feelin good today",
         distance: 9,
-        moving_time: 5400,
         elapsed_time: 5400,
         elevation_gain: 954,
         start_date: "2019-09-01T15:48:38Z"
@@ -102,7 +101,6 @@
             title: "slowest ride ever!",
             description: "feelin bad today",
             distance: 54,
-            moving_time: 54000,
             elapsed_time: 54000,
             elevation_gain: 3000,
             start_date: "2019-09-01T15:48:38Z"
