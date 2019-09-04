@@ -29,5 +29,5 @@
 
 
 ## **BONUS**
-## **8. Segments**
+** Segments**
 * Add segments to the workout stats
