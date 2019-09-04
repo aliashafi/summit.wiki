@@ -8,6 +8,7 @@
 * User cannot see any feed unless logged in
 
 ## **2. Hosting Heroku**
+* Host App on Heroku
 
 ## **3. Production README**
 * Keep track of application decisions
