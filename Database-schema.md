@@ -44,7 +44,7 @@
 | elevation_gain  | integer   | not null, default: 0             |
 | start_date      | integer   | not null                         |
 | end_date        | integer   | not null                         |
-| coordinates     | array     | not null                         |
+| coordinates     | string    | not null                         |
 | personal_record | boolean   | includes: [true, false]          |
 
 * `athlete_id` references a given athlete
@@ -53,13 +53,14 @@
 * `description` does not need to be present
 * average_speed will be calculated in the model 
 * `elapsed_time` in seconds 
+* `coordinates` will be stringified json objects which I will later parse using JSON.parse()
 
 **`segments`**
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
-| coordinates | array     | not null              |
+| coordinates | string    | not null              |
 | title       | string    | not null              |
 
 
