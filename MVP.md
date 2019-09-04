@@ -28,6 +28,6 @@
 * See interactive gps map with Elevation Chart
 
 
-BONUS
+## **BONUS**
 ## **8. Segments**
 * Add segments to the workout stats
