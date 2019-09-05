@@ -48,35 +48,10 @@
 | personal_record | boolean   | includes: [true, false]          |
 
 * `athlete_id` references a given athlete
-* `coordinates` will be imported from gpx file to render map
 * all stats default to 0
 * `description` does not need to be present
 * average_speed will be calculated in the model 
 * `elapsed_time` in seconds 
-* `coordinates` will be stringified json objects which I will later parse using JSON.parse()
-
-**`segments`**
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | primary key, not null |
-| coordinates | string    | not null              |
-| title       | string    | not null              |
-
-
-**`segment_records`**
-
-| column name     | data type | details                             |
-|-----------------|-----------|-------------------------------------|
-| id              | integer   | primary key, not null               |
-| althete_id      | integer   | foreign key, not null, indexed true |
-| segment_id      | integer   | foreign key, not null, indexed true |
-| personal_record | integer   | not null                            |
-
-* `athlete_id` references `athlete` 
-* `segment_id` references `segment`
-* `personal_record` in seconds to complete segment 
-
 
 **`kudos`**
 
