@@ -71,7 +71,7 @@
             elevation_gain: 3000,
             start_date: "2019-09-01T15:48:38Z"
             end_date: "2019-09-01T16:54:13Z",
-            coordinates: `stringified json object`
+            coordinates: `coordinates in string`
             personal_record: 'false'
         },
     },
@@ -87,11 +87,11 @@
     },
     segments: {
         1: {
-            coordinates: `stringified json object`,
+            coordinates: `coordinates in string`,
             title: 'kick ur butt hill'
         },
         2: {
-            coordinates: `stringified json object`,
+            coordinates: `coordinates in string``,
             title: 'hawk hill'
         },
     }
