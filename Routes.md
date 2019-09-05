@@ -22,3 +22,8 @@
 * `POST` /api/activities - add activity manually (this feature wont have option to add gps coordinates*
 * `DELETE` /api/activies/:id - delete activity
 
+
+### `likes`
+* `POST` /api/activities/:activity_id/likes - like a chirp
+
+
