@@ -3,7 +3,7 @@
 
 ## **1. User Auth**
 * User can sign in 
-* User can sing up
+* User can sign up
 * Demo login 
 * User cannot see any feed unless logged in
 
@@ -13,21 +13,18 @@
 ## **3. Production README**
 * Keep track of application decisions
 
-## **4. Upload Activity via GPX file**
+## **4. Create/Save Route **
 * Have upload page to import GPX file 
 * Convert GPX file to geoJSON and save related data to the database
 
-## **5. Save Activity**
-* Save activity to profile 
+## **5. User Profile **
+* Show recent activities 
+* Show stats on recent runs
 
-## **6. Workout Feed** 
+## **6. Workout Feed ** 
 * View friends workout feeds 
 
-## **7. Workout Stats** 
+## **7. Workout Stats ** 
 * On click of workout, see: Average HR, Average Speed, Elapsed Time, Elevation, Distance
 * See interactive gps map with Elevation Chart
 
-
-##**BONUS**
-** Segments**
-* Add segments to the workout stats
