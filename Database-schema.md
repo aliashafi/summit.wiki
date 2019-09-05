@@ -1,5 +1,5 @@
 
-**`athletes`**
+**`users`**
 
 | column name         | data type| details                        |
 |---------------------|----------|--------------------------------|
@@ -24,7 +24,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
-| athlete_id  | integer   | foreign key, not null |
+| user_id  | integer   | foreign key, not null |
 | follower_id | integer   | foreign key, not null |
 * index on `[follower_id, athlete_id], unique: true`
 * both `follower_id` and `athlete_id` reference `athletes`
@@ -35,7 +35,7 @@
 | column name     | data type | details                          |
 |-----------------|-----------|----------------------------------|
 | id              | integer   | not null, primary key            |
-| athlete_id      | integer   | not null, foreign key            |
+| user_id         | integer   | not null, foreign key            |
 | activity_type   | string    | include: ["Ride", "Run", "Swim"] |
 | title           | string    | not null                         |
 | distance        | integer   | not null, default: 0             |
@@ -58,7 +58,7 @@
 | column name | data type | details                             |
 |-------------|-----------|-------------------------------------|
 | id          | integer   | primary key, not null               |
-| althete_id  | integer   | foreign key, not null, indexed true |
+| user_id     | integer   | foreign key, not null, indexed true |
 | activity_id | integer   | foreign key, not null, indexed true |
 
 * Kudos are "likes"
@@ -73,7 +73,7 @@
 | column name | data type | details                             |
 |-------------|-----------|-------------------------------------|
 | id          | integer   | primary key, not null               |
-| althete_id  | integer   | foreign key, not null, indexed true |
+| user_id     | integer   | foreign key, not null, indexed true |
 | activity_id | integer   | foreign key, not null, indexed true |
 | comment     | string    | not null                            |
 
@@ -83,4 +83,4 @@
 * `activity_id` references `activity` 
 
 #### Overview 
-An athlete will have a `profile` with listed `stats` calculated from all activities, recent `activities` and `followers`. A user can post an `activity` of type "Run", "Swim" or "Bike". Any user can `comment` or give `kudos`. 
+A user will have a `profile` with listed `stats` calculated from all activities, recent `activities` and `followers`. A user can post an `activity` of type "Run", "Swim" or "Bike". Any user can `comment` or give `kudos`. 
