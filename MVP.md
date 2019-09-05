@@ -26,5 +26,4 @@
 
 ## **7. Workout Stats** 
 * On click of workout, see: Average HR, Average Speed, Elapsed Time, Elevation, Distance
-* See interactive gps map with Elevation Chart
 
