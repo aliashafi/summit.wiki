@@ -17,7 +17,7 @@
 | updated_at          | datetime | not null                       |
 
 * index on `username, unique: true`
-* index on `[:firstname, :lastname]`
+* index on `[:firstname, :lastname], unique: true`
 
 **`followers`**
 
