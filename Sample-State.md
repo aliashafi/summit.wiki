@@ -2,7 +2,7 @@
 
 {
   entities: {
-    athletes: {
+    users: {
       1: {
         id: 1,
         username: "aliashafi",
@@ -36,84 +36,63 @@
     },
     followers: {
       1: {
-        athlete_id: 1,
-        follower_id: 2, 
+        userId: 1,
+        followerId: 2, 
         personal_record: 8509,
       },
       2: {
-        athlete_id: 2,
-        follower_id: 3,
-        personal_record: 8509    
+        userId: 2,
+        followerId: 3,
+        personalRecord: 8509    
       },
     },
 
     activities: {
       1: {
-        athlete_id: 1,
-        activity_type: 'Run',
-        title: "fastest run ever!",
-        description: "feelin good today",
-        distance: 9,
-        elapsed_time: 5400,
-        elevation_gain: 954,
-        start_date: "2019-09-01T15:48:38Z"
-        end_date: "2019-09-01T16:54:13Z",
-        coordinates: `stringified json object`
-          personal_record: 'false'
+            userId: 1,
+            activityType: 'Run',
+            title: "fastest run ever!",
+            description: "feelin good today",
+            distance: 9,
+            elapsedTime: 5400,
+            elevationGain: 954,
+            startDate: "2019-09-01T15:48:38Z"
+            endDate: "2019-09-01T16:54:13Z",
+            coordinates: `stringified json object`
+            personalRecord: 'false'
         },
         2: {
-            athlete_id: 1,
-            activity_type: 'Ride',
+            userId: 1,
+            activityType: 'Ride',
             title: "slowest ride ever!",
             description: "feelin bad today",
             distance: 54,
-            elapsed_time: 54000,
-            elevation_gain: 3000,
-            start_date: "2019-09-01T15:48:38Z"
-            end_date: "2019-09-01T16:54:13Z",
+            elapsedTime: 54000,
+            elevationGain: 3000,
+            startDate: "2019-09-01T15:48:38Z"
+            endDate: "2019-09-01T16:54:13Z",
             coordinates: `coordinates in string`
-            personal_record: 'false'
+            personalRecord: 'false'
         },
-    },
-    segment_records: {
-        1: {
-            athlete_id: 1
-            segment_id: 2
-        },
-        2: {
-            athlete_id: 1
-            segment_id: 3
-        }
-    },
-    segments: {
-        1: {
-            coordinates: `coordinates in string`,
-            title: 'kick ur butt hill'
-        },
-        2: {
-            coordinates: `coordinates in string``,
-            title: 'hawk hill'
-        },
-    }
     kudos: {
         1: {
-            athlete_id: 1,
-            activity_id: 3
+            userId: 1,
+            activityId: 3
         },
         2: {
-            athlete_id: 1,
-            activity_id: 3
+            userId: 1,
+            activityId: 3
         }
     }
     comments: {
         1: {
-            athlete_id: 1
-            activity_id: 3
+            userId: 1
+            activityId: 3
             comment: "you are a superstar!!"
         }
         2: {
-            athlete_id: 2
-            activity_id: 1
+            userId: 2
+            activityId: 1
             comment: "you are the best!!"
         }
     }
@@ -125,7 +104,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { currentuserId: 25 }
 }
 
 ```
