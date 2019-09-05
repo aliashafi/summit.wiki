@@ -24,6 +24,13 @@
 
 
 ### `likes`
-* `POST` /api/activities/:activity_id/likes - like a chirp
+* `POST` /api/activities/:activity_id/likes - like an activity
+* `DELETE` /api/activities/:activity_id/likes - unlike an activity
+
+
+### `comments`
+* `POST` /api/activities/:activity_id/comments - comment on an activity
+* `DELETE` /api/activities/:activity_id/comments - delete comment an activity
+
 
 
