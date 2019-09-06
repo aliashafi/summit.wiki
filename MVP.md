@@ -39,6 +39,6 @@
     * see histogram of all workout activity in the past 2 months
     * see nice plot of how many activities done in the last week
 
-## **7. Workout Stats** (**estimated time: 2 plus days)
-* On click of workout, see: Average HR, Average Speed, Elapsed Time, Elevation, Distance
+## **7. Workout Stats** 
+* On click of workout, see: Average HR, Average Speed, Elapsed Time, Elevation, Distance (**estimated time: 2 plus days)
 
