@@ -13,15 +13,18 @@ The following routes, defined in App, will render components between NavBar and 
 * `/login` : **SessionForm**
 * `/signup` : **NewUserForm**
 
-`./components/activity..`
-* `/activity` : **ActivityForm**
+`./activity..`
+* `/activity/form` : **ActivityForm**
 * `/activity/:activity_id` : **ActivityItem**
-* `/activity/:activity_id` : **ActivityItem**
-* `/activity/:activity_id/details` : **ActivityItemDetails**
 
-`./components/users..`
+`./routes..`
+* `/route/form` : **RouteForm**
+* `/route/:route_id` : **RouteItem**
+* `/route` : **Routes**
+
+`./users..`
 * `/users/:userId` : **userProfile**
 
 
-* `/feed` : **Activities**
+* `/feed` : **ActivitieFeed**
 
