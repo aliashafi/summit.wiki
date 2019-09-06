@@ -55,6 +55,7 @@
 
 
 **`routes`**
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
