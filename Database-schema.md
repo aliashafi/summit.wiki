@@ -53,6 +53,14 @@
 * average_speed will be calculated in the model 
 * `elapsed_time` in seconds 
 
+
+**`routes`**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| athlete_id  | integer   | foreign key, not null |
+| follower_id | integer   | foreign key, not null |
+
 **`kudos`**
 
 | column name | data type | details                             |
