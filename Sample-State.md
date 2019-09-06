@@ -74,6 +74,14 @@
             coordinates: `coordinates in string`
             personalRecord: 'false'
         },
+    routes: {
+        1: {
+            coordinates: 'string',
+        },
+        2: {
+           coordinates: 'string',
+        },
+
     kudos: {
         1: {
             userId: 1,
